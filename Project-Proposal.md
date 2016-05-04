@@ -11,6 +11,8 @@ Other stakeholders:
 * Family and friends of the travelers who want to look at the traveler's route for entertainment purposes
 
 ## System context
+We will use either Flask or Django hosting platform. 
+
 Our application will require Google Map API and the Gmaps Heatmap plugin.
 * For the Google Maps API, we will send the GPX longitude and latitude points to the API to draw the path that the bikers took. 
 * For the heat map we will use the Gmaps Heatmap (gmaps-heatmap.js). Configurations options are passed to the plugin in a configuration object, such as scaleRadius, radius, and useLocalExtrema. 
