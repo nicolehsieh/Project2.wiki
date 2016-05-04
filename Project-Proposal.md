@@ -1,9 +1,7 @@
 # Contents of the Project Proposal
 
- 
-JennyHasEdited yay
 ## Purpose of the proposed system
-Very brief: One short paragraph explaining what need the software will meet, and how. This will be fleshed out below in the discussion of users, use cases, and behavioral requirements.
+The purpose of the proposed system is to visualize GPS tracking data in a simple and effective manner in order to make it more accessible to people. It will accept GPX tracks and clearly display the data in the form of an animated path. 
 
 ## Stakeholders
 * Users. Briefly list each set of users with distinct needs.
