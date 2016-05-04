@@ -44,6 +44,17 @@ Main dependencies:
 * path data display depends on working google map display
 * path display depends on path data stored in SpatiaLite database
 
+Software architecture:
+* We are hoping to making this application as modular as possible so that we can independently work on each module.
+* Modules:
+   - Front-end Web design (Independent)
+   - SpatiaLite Database (Independent)
+   - Drawing the path with Google Map API
+      - Will be dependent on the SpatiaLite database because it needs to load the data from the database to connect with the Google API 
+      - However, basic Google Map API set up shouldn't have any dependencies.
+
+
+
 Major Risks:
 * We don't all have experience building an interactive application involving google maps, GPX data, the SpatiaLite database, heat maps, time-based animations, or file uploads onto a webpage
 * We feel relatively confident about creating the web interface itself, but not confident about most of the functionality
