@@ -5,7 +5,7 @@ The purpose of the proposed system is to visualize GPS tracking data in a simple
 
 ## Stakeholders
 Users:
-* Bikers, drivers, runners, and other travelers who want to track their routes
+* Bikers, drivers, runners, and other travelers who want to track their routes; such travelers shall be referred to as "bikers" throughout this document.
 
 Other stakeholders:
 * Family and friends of the travelers who want to look at the traveler's route for entertainment purposes
@@ -18,6 +18,12 @@ Your software will generally exist in a context of other software, hardware, and
 
 
 ## Behavioral requirements
+
+* The user will be able to upload a GPX file, and the system will visualize the tracks on the map by showing paths that corresponds to the paths in the GPX file. 
+* There will be a scroll bar which controls the time variable, and the path shall move forward and backwards in accordance with the position of the time bar.
+* For more potential functionalities, see "Future versions" section.
+
+
 A requirement like “when the user pushes the red button, the wheels fall off the cart” is behavioral. A requirement like “the system can easily be reconfigured for extraterrestrial navigation” is non-behavioral. (The common term “non-functional requirements” is not quite the same as non-behavioral, and in fact is not very well defined, but often covers some of the same properties.
 
 Organize behavioral requirements into use cases. Each use case involves at least one user attempting to perform some action (e.g., request a ride) to meet some goal. More than one behavioral requirement may be grouped under one use case, and sometimes a single behavior may be part of more than one use case. Factor appropriately so that a behavioral requirement is described only once even if it is referenced in more than one use case.
