@@ -1,5 +1,9 @@
 ## Possibly Helpful Links:
 
+#### Git
+* https://help.github.com/articles/using-pull-requests/
+* https://help.github.com/articles/fork-a-repo/
+
 #### GPSVISUALIZER:
 * http://www.gpsvisualizer.com/
 * We can go there to check the gpx dataset
