@@ -25,12 +25,15 @@ Our application will require Google Map API and the Gmaps Heatmap plugin.
 * For more potential functionalities, see "Future versions" section.
 
 ## Other requirements
-Many requirements of a software system may not be described as required behaviors for particular use cases. This includes in particular certain negative or restrictive requirements, such as Only authorized dispatchers may view ride requests other than their own. In addition, non-behavioral requirements may include properties about the development, build, or deployment processes, which are not directly visible to users of the system.
+
+System must be able to handle GPX files. There will not need to be different interfaces for general users vs administrators; all users will have the same capabilities. 
+
+[Many requirements of a software system may not be described as required behaviors for particular use cases. This includes in particular certain negative or restrictive requirements, such as Only authorized dispatchers may view ride requests other than their own. In addition, non-behavioral requirements may include properties about the development, build, or deployment processes, which are not directly visible to users of the system.]
 
 
 ## Value
-Why is the system you plan to build worthwhile? What is its value to the stakeholders described above? For a SafeRide app, this would be a short explanation of how the application will benefit riders and dispatchers. For a game, it would be a short explanation of what will be attractive and unique about the game.
 
+It is worthwhile for bikers to track their progress and be able to easily see it clearly displayed for a number of reasons. First of all, they can see how far and fast they rode, which may help to inform future decisions about what routes to take in future rides, etc. In addition, this is a good foundation for a later version which could incorporate live data. Once the system handles live data, it can also be helpful for safety reasons, so others can track the biker's progress as they go.
 
 ## Design Concept
 Consider this a brief argument that your project is feasible given your resources, including time available. Usually this will include:
