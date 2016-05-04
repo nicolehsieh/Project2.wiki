@@ -30,8 +30,6 @@ Our application will require Google Map API and the Gmaps Heatmap plugin.
 
 System must be able to handle GPX files. There will not need to be different interfaces for general users vs administrators; all users will have the same capabilities. 
 
-[Many requirements of a software system may not be described as required behaviors for particular use cases. This includes in particular certain negative or restrictive requirements, such as Only authorized dispatchers may view ride requests other than their own. In addition, non-behavioral requirements may include properties about the development, build, or deployment processes, which are not directly visible to users of the system.]
-
 
 ## Value
 
