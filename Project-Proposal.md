@@ -4,10 +4,11 @@
 The purpose of the proposed system is to visualize GPS tracking data in a simple and effective manner in order to make it more accessible to users. It will accept GPX tracks and clearly display the data in the form of an animated path. 
 
 ## Stakeholders
-* Users: 
-- Bikers, drivers, runners, and other travelers who want to track their routes
+Users:
+* Bikers, drivers, runners, and other travelers who want to track their routes
 
-* Other stakeholders - family and friends of the travelers who want to look at the traveler's route for entertainment purposes. 
+Other stakeholders:
+* Family and friends of the travelers who want to look at the traveler's route for entertainment purposes
 
 ## System context
 Your software will generally exist in a context of other software, hardware, and human systems. This might include:
