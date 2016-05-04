@@ -1,5 +1,7 @@
 # Contents of the Project Proposal
 
+ 
+JennyHasEdited yay
 ## Purpose of the proposed system
 Very brief: One short paragraph explaining what need the software will meet, and how. This will be fleshed out below in the discussion of users, use cases, and behavioral requirements.
 
@@ -12,6 +14,7 @@ Your software will generally exist in a context of other software, hardware, and
 * For a video game: Hardware and software platforms (e.g, Xbox, Occulus Rift, Unity) on which the game will run, or distribution through Steam.
 * For a web application: Hosting platform, either specifically (e.g., Digital Ocean, AWS, Heroku) or the characteristics that your hosting platform must have (e.g., support for Python 3 and SQLite).
 * For any application that uses an external service or API like the Google Maps API: What information your application sends to the API or service and what it receives.
+
 
 ## Behavioral requirements
 A requirement like “when the user pushes the red button, the wheels fall off the cart” is behavioral. A requirement like “the system can easily be reconfigured for extraterrestrial navigation” is non-behavioral. (The common term “non-functional requirements” is not quite the same as non-behavioral, and in fact is not very well defined, but often covers some of the same properties.
