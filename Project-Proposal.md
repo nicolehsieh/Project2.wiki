@@ -38,9 +38,7 @@ System must be able to handle GPX files. There will not need to be different int
 It is worthwhile for bikers to track their progress and be able to easily see it clearly displayed for a number of reasons. First of all, they can see how far and fast they rode, which may help to inform future decisions about what routes to take in future rides, etc. In addition, this is a good foundation for a later version which could incorporate live data. Once the system handles live data, it can also be helpful for safety reasons, so others can track the biker's progress as they go.
 
 ## Design Concept
-Consider this a brief argument that your project is feasible given your resources, including time available. Usually this will include:
-
-
+Consider this a brief argument that your project is feasible given your resources, including time available. 
 
 Software architecture:
 * We are hoping to making this application as modular as possible so that we can independently work on each module.
