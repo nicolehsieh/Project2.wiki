@@ -10,8 +10,7 @@
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>B
-        </TD> 
+        <TD>proposal</TD> 
     </TR> 
     <TR> 
         <TH ROWSPAN=2>Julie</TH> 
@@ -31,7 +30,7 @@
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>E</TD> 
+        <TD>proposal</TD> 
     </TR> 
 </TABLE>
 
