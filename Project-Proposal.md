@@ -1,11 +1,13 @@
 # Contents of the Project Proposal
 
 ## Purpose of the proposed system
-The purpose of the proposed system is to visualize GPS tracking data in a simple and effective manner in order to make it more accessible to people. It will accept GPX tracks and clearly display the data in the form of an animated path. 
+The purpose of the proposed system is to visualize GPS tracking data in a simple and effective manner in order to make it more accessible to users. It will accept GPX tracks and clearly display the data in the form of an animated path. 
 
 ## Stakeholders
-* Users. Briefly list each set of users with distinct needs.
-* Other stakeholders. Sometimes users are the only stakeholders. Often, though, some people who do not use the software directly may nonetheless have a stake in its use. For example, point-of-sale software in a store might be used only by store personnel, but might affect the experience of store customers, so they would be stakeholders in the software. A regulatory agency would be a stakholder in medical software.
+* Users: 
+- Bikers, drivers, runners, and other travelers who want to track their routes
+
+* Other stakeholders - family and friends of the travelers who want to look at the traveler's route for entertainment purposes. 
 
 ## System context
 Your software will generally exist in a context of other software, hardware, and human systems. This might include:
