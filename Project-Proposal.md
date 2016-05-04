@@ -16,8 +16,10 @@ Your software will generally exist in a context of other software, hardware, and
 * For a web application: Hosting platform, either specifically (e.g., Digital Ocean, AWS, Heroku) or the characteristics that your hosting platform must have (e.g., support for Python 3 and SQLite).
 * For any application that uses an external service or API like the Google Maps API: What information your application sends to the API or service and what it receives.
 
-We will send the GPX longitude and latitude points to Google Maps API to draw the path that the bikers took.
-For the heat map we will use the Gmaps Heatmap (gmaps-heatmap.js). Configurations options are passed to the plugin in a configuration object, such as scaleRadius, radius, and useLocalExtrema. 
+Our application will require external Google Map API and the Gmaps Heatmap plugin.
+* For the Google Maps API, we will send the GPX longitude and latitude points to the API to draw the path that the bikers took. 
+* For the heat map we will use the Gmaps Heatmap (gmaps-heatmap.js). Configurations options are passed to the plugin in a configuration object, such as scaleRadius, radius, and useLocalExtrema. 
+
 
 
 ## Behavioral requirements
