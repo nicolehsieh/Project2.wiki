@@ -10,3 +10,7 @@
 #### Heatmap.js 
 - GMaps: https://www.patrick-wied.at/static/heatmapjs/plugin-gmaps-layer.html
 - Leaflets: https://www.patrick-wied.at/static/heatmapjs/plugin-leaflet-layer.html
+
+
+#### Other:
+- http://www.urbanhikr.com/how-to-import-gpx-into-google-maps/
