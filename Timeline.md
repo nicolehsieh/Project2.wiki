@@ -1,10 +1,10 @@
-<TABLE  CELLPADDING=2>
+<TABLE  CELLPADDING=3>
     <TR> 
-        <TH COLSPAN=2>Week 6</TH>     
+        <TH COLSPAN=3>Week 6</TH>     
     </TR> 
     <TR> 
         <TD><b>Jenny Horn</b></TD> 
-        <TD></TD> 
+        <TD><TH COLSPAN=2></TH></TD> 
     </TR> 
     <TR> 
         <TD><b>Julie Stringham</b></TD> 
@@ -12,7 +12,9 @@
     </TR> 
     <TR> 
         <TD><b>Nicole Hsieh</b></TD> 
-        <TD> Research...
+        <TD ROWSPAN=4>
+<TD>4/25/2016</TD> 
+<TD>4/25/2016</TD> 
         </TD> 
     </TR> 
 </TABLE>
