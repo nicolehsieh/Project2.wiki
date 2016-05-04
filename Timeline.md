@@ -12,7 +12,7 @@
     </TR> 
     <TR> 
         <TD><b>Nicole Hsieh</b></TD> 
-        <TD>
+        <TD> Research...
         </TD> 
     </TR> 
 </TABLE>
