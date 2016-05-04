@@ -1,78 +1,152 @@
-<TABLE  CELLPADDING=2>
+<TABLE  CELLPADDING=5>
     <TR> 
-        <TH COLSPAN=2>Week 6</TH>     
+        <TH COLSPAN=5>Week 6</TH>     
+    </TR>
+    <TR> 
+        <TH ROWSPAN=2>Jenny</TH> 
+        <TD><b>Goals</b></TD> 
+        <TD>A</TD> 
     </TR> 
+
     <TR> 
-        <TD><b>Jenny Horn</b></TD> 
-        <TD></TD> 
-    </TR> 
-    <TR> 
-        <TD><b>Julie Stringham</b></TD> 
-        <TD> Research & Very short in-class presentation
+        <TD><b>Accomplished</b></TD> 
+        <TD>B
         </TD> 
     </TR> 
     <TR> 
-        <TD><b>Nicole Hsieh</b></TD> 
-        <TD> Research...
-        </TD> 
+        <TH ROWSPAN=2>Julie</TH> 
+        <TD><b>Goals</b></TD> 
+        <TD>Research & Very short in-class presentation</TD> 
     </TR> 
-</TABLE>
-<br>
-<TABLE  CELLPADDING=2>
+
     <TR> 
-        <TH COLSPAN=2>Week 7</TH>     
-    </TR> 
-    <TR> 
-        <TD><b>Jenny Horn</b></TD> 
-        <TD></TD> 
-    </TR> 
-    <TR> 
-        <TD><b>Julie Stringham</b></TD> 
-        <TD></TD> 
-    </TR> 
-    <TR> 
-        <TD><b>Nicole Hsieh</b></TD> 
-        <TD>
-        </TD> 
-    </TR> 
-</TABLE>
-<br>
-<TABLE  CELLPADDING=2>
-    <TR> 
-        <TH COLSPAN=2>Week 8</TH>     
-    </TR> 
-        <TR> 
-        <TD><b>Jenny Horn</b></TD> 
-        <TD></TD> 
-    </TR> 
-    <TR> 
-        <TD><b>Julie Stringham</b></TD> 
-        <TD></TD> 
-    </TR> 
-    <TR> 
-        <TD><b>Nicole Hsieh</b></TD> 
-        <TD>
-        </TD> 
+        <TD><b>Accomplished</b></TD> 
+        <TD>D</TD> 
     </TR>  
-</TABLE>
-<br>
-<TABLE  CELLPADDING=2>
     <TR> 
-        <TH COLSPAN=2>Week 9</TH>     
+        <TH ROWSPAN=2>Nicole Hsieh</TH> 
+        <TD><b>Goals</b></TD> 
+        <TD>Research</TD> 
     </TR> 
+
     <TR> 
-        <TD><b>Jenny Horn</b></TD> 
-        <TD></TD> 
+        <TD><b>Accomplished</b></TD> 
+        <TD>E</TD> 
     </TR> 
-    <TR> 
-        <TD><b>Julie Stringham</b></TD> 
-        <TD></TD> 
-    </TR> 
-    <TR> 
-        <TD><b>Nicole Hsieh</b></TD> 
-        <TD>
-        </TD> 
-    </TR>  
 </TABLE>
 
-# PROJECT DUE WEEK 10!!!!!
+<TABLE  CELLPADDING=5>
+    <TR> 
+        <TH COLSPAN=5>Week 7</TH>     
+    </TR>
+    <TR> 
+        <TH ROWSPAN=2>Jenny</TH> 
+        <TD><b>Goals</b></TD> 
+        <TD>A</TD> 
+    </TR> 
+
+    <TR> 
+        <TD><b>Accomplished</b></TD> 
+        <TD>B
+        </TD> 
+    </TR> 
+    <TR> 
+        <TH ROWSPAN=2>Julie</TH> 
+        <TD><b>Goals</b></TD> 
+        <TD>C</TD> 
+    </TR> 
+
+    <TR> 
+        <TD><b>Accomplished</b></TD> 
+        <TD>D</TD> 
+    </TR>  
+    <TR> 
+        <TH ROWSPAN=2>Nicole Hsieh</TH> 
+        <TD><b>Goals</b></TD> 
+        <TD>E</TD> 
+    </TR> 
+
+    <TR> 
+        <TD><b>Accomplished</b></TD> 
+        <TD>F
+        </TD> 
+    </TR> 
+</TABLE>
+
+
+<TABLE  CELLPADDING=5>
+    <TR> 
+        <TH COLSPAN=5>Week 8</TH>     
+    </TR>
+    <TR> 
+        <TH ROWSPAN=2>Jenny</TH> 
+        <TD><b>Goals</b></TD> 
+        <TD>A</TD> 
+    </TR> 
+
+    <TR> 
+        <TD><b>Accomplished</b></TD> 
+        <TD>B
+        </TD> 
+    </TR> 
+    <TR> 
+        <TH ROWSPAN=2>Julie</TH> 
+        <TD><b>Goals</b></TD> 
+        <TD>C
+    </TR> 
+
+    <TR> 
+        <TD><b>Accomplished</b></TD> 
+        <TD>D
+        </TD> 
+    </TR>  
+    <TR> 
+        <TH ROWSPAN=2>Nicole Hsieh</TH> 
+        <TD><b>Goals</b></TD> 
+        <TD>E</TD> 
+    </TR> 
+
+    <TR> 
+        <TD><b>Accomplished</b></TD> 
+        <TD>F
+        </TD> 
+    </TR> 
+</TABLE>
+
+
+<TABLE  CELLPADDING=5>
+    <TR> 
+        <TH COLSPAN=5>Week 9</TH>     
+    </TR>
+    <TR> 
+        <TH ROWSPAN=2>Jenny</TH> 
+        <TD><b>Goals</b></TD> 
+        <TD>A</TD> 
+    </TR> 
+
+    <TR> 
+        <TD><b>Accomplished</b></TD> 
+        <TD>B
+        </TD> 
+    </TR> 
+    <TR> 
+        <TH ROWSPAN=2>Julie</TH> 
+        <TD><b>Goals</b></TD> 
+        <TD>C
+    </TR> 
+
+    <TR> 
+        <TD><b>Accomplished</b></TD> 
+        <TD>D</TD> 
+    </TR>  
+    <TR> 
+        <TH ROWSPAN=2>Nicole Hsieh</TH> 
+        <TD><b>Goals</b></TD> 
+        <TD>E</TD> 
+    </TR> 
+
+    <TR> 
+        <TD><b>Accomplished</b></TD> 
+        <TD>F</TD> 
+    </TR> 
+</TABLE>
