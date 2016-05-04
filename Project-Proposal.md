@@ -56,3 +56,4 @@ Major Risks:
 * We don't all have experience building an interactive application involving google maps, GPX data, the SpatiaLite database, heat maps, time-based animations, or file uploads onto a webpage
 * We feel relatively confident about creating the web interface itself, but not confident about most of the functionality
 * The size of the file being uploaded will definitely be a limitation, and we are not yet sure how that will affect the outcome of our project
+* The GPS track animation and heat-map generator carry on very different functionalities, and will require some advanced UI design to make the separate functionalities clear to the user
