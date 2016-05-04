@@ -37,12 +37,8 @@ It is worthwhile for bikers to track their progress and be able to easily see it
 
 ## Design Concept
 Consider this a brief argument that your project is feasible given your resources, including time available. Usually this will include:
-* Architectural design sketch. By “sketch” I do not necessarily mean a diagram, although a diagram may be useful. With or without a diagram, there should be a brief textual description of what the major components of your system are, and how you plan to build them (e.g., you might say that a data store will be implemented as a module wrapping an interface to MySQL).
 
-Main dependencies:
-* path animation depends on path data
-* path data display depends on working google map display
-* path display depends on path data stored in SpatiaLite database
+
 
 Software architecture:
 * We are hoping to making this application as modular as possible so that we can independently work on each module.
@@ -52,7 +48,10 @@ Software architecture:
    - Drawing the path with Google Map API
       - Will be dependent on the SpatiaLite database because it needs to load the data from the database to connect with the Google API 
       - However, basic Google Map API set up shouldn't have any dependencies.
-
+* Main dependencies:
+   - path animation depends on path data
+   - path data display depends on working google map display
+   - path display depends on path data stored in SpatiaLite database
 
 
 Major Risks:
