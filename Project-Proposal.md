@@ -38,5 +38,9 @@ It is worthwhile for bikers to track their progress and be able to easily see it
 ## Design Concept
 Consider this a brief argument that your project is feasible given your resources, including time available. Usually this will include:
 * Architectural design sketch. By “sketch” I do not necessarily mean a diagram, although a diagram may be useful. With or without a diagram, there should be a brief textual description of what the major components of your system are, and how you plan to build them (e.g., you might say that a data store will be implemented as a module wrapping an interface to MySQL).
-* Main dependencies. These may be at the level of subsystems and major components, but usually they will be most useful at the level of features or capabilities of those components (feature X of component C requires capability Y of component D), because dependencies at this level help determine potential build orders.
+Main dependencies
+* path animation depends on path data
+* path data display depends on working google map display
+
+These may be at the level of subsystems and major components, but usually they will be most useful at the level of features or capabilities of those components (feature X of component C requires capability Y of component D), because dependencies at this level help determine potential build orders.
 * Roughly assessment of the work and risk of each major component. Where there is most risk, it may be useful to break down the work and risk by feature (e.g., “we are confident of building a basic 2D scatter plot quickly, but consider the 3D holographic display a risk for completion in the second week”).
