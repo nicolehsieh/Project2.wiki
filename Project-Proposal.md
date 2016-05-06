@@ -24,6 +24,8 @@ Our application will require Google Map API and the Gmaps Heatmap plugin.
 * The user will be able to upload a GPX file, and the system will visualize the tracks on the map by showing paths that corresponds to the paths in the GPX file. 
 * There will be a scroll bar which controls the time variable, and the path shall move forward and backwards in accordance with the position of the time bar.
 * When no file has been uploaded, the map will still be displayed but there will be no paths, and the animation scroll bar will have no affect on the display.
+HEATMAP:
+* If we decide to implement the heatmap, it will be in a separate tab from the animated tracks. We will start by focusing on the animated tracks though.
 * For more potential functionalities, see "Future versions" section.
 
 ## Other requirements
