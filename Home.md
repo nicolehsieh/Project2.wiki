@@ -23,3 +23,7 @@
 
 #### Other:
 - http://www.urbanhikr.com/how-to-import-gpx-into-google-maps/
+- http://www.jacquet80.eu/blog/post/2011/02/Display-GPX-tracks-using-Google-Maps-API
+- https://developers.google.com/maps/documentation/javascript/markers#complex_icons
+- http://flask.pocoo.org/docs/0.10/patterns/fileuploads/
+- http://brunorocha.org/python/flask/flask-google-maps-plus-how-to-write-a-flask-extension.html
