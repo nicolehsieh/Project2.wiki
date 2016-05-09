@@ -25,13 +25,15 @@
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>Research about Google Maps API. Tested on ix with a simple google map display to familiarize myself with the environment. <a href="http://ix.cs.uoregon.edu/~nhsieh/Project2/google_maps.html">Link</a> to example.
+        <TD>Research on related areas for projects
         </TD> 
     </TR> 
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD></TD> 
+        <TD>Research about Google Maps API. Other founds on research are posted on Home Page Wiki. 
+        <BR>Tested on ix with a simple google map display to familiarize myself with the environment. 
+        <BR><a href="http://ix.cs.uoregon.edu/~nhsieh/Project2/google_maps.html">Link</a> to example.</TD> 
     </TR> 
 </TABLE>
 
