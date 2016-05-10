@@ -5,22 +5,22 @@
     <TR> 
         <TH ROWSPAN=2>Jenny</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>Research on Google Maps API, Google Maps in HTML and ajax, Python Flask, user-uploaded files to a webpage, and GPX display on Google Map. Created basic page with Google Map display, basic html file upload form, and tried to create gpx track overlay in ajax (unsuccessful) </TD> 
+        <TD>Research basic concepts for project, gain understanding about necessary steps for implementation and how to divide up the project among team members</TD> 
     </TR> 
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD></TD> 
+        <TD>Research on Google Maps API, Google Maps in HTML and ajax, Python Flask, user-uploaded files to a webpage, and GPX display on Google Map. Created basic page with Google Map display, basic html file upload form, and tried (unsuccessfully) to create GPX track overlay in ajax </TD> 
     </TR> 
     <TR> 
         <TH ROWSPAN=2>Julie</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>Research & In-class presentation</TD> 
+        <TD></TD> 
     </TR> 
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>D</TD> 
+        <TD>Research & In-class presentation</TD> 
     </TR>  
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
@@ -44,12 +44,13 @@
     <TR> 
         <TH ROWSPAN=2>Jenny</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>A</TD> 
+        <TD>Create Basic working app which accepts file upload and displays google map with gpx track (taken from uploaded file) on the same page</TD> 
     </TR> 
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>B
+        <TD> - Downloaded Flask and got it up and running.
+ - Created basic working app which accepts file upload and displays google map on the same page (file upload doesn't do anything, just exists) 
         </TD> 
     </TR> 
     <TR> 
