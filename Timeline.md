@@ -50,6 +50,7 @@
     <TR> 
         <TD><b>Accomplished</b></TD> 
         <TD> - Downloaded Flask and got it up and running.
+
  - Created basic working app which accepts file upload and displays google map on the same page (file upload doesn't do anything, just exists) 
         </TD> 
     </TR> 
