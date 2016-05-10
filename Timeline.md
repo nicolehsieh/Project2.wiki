@@ -5,7 +5,7 @@
     <TR> 
         <TH ROWSPAN=2>Jenny</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>A</TD> 
+        <TD>Research on Google Maps API, Google Maps in HTML and ajax, Python Flask, user-uploaded files to a webpage, and GPX display on Google Map. Created basic page with Google Map display, basic html file upload form, and tried to create gpx track overlay in ajax (unsuccessful) </TD> 
     </TR> 
 
     <TR> 
@@ -15,7 +15,7 @@
     <TR> 
         <TH ROWSPAN=2>Julie</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>Research & Very short in-class presentation</TD> 
+        <TD>Research & In-class presentation</TD> 
     </TR> 
 
     <TR> 
