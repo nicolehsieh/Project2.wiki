@@ -107,7 +107,9 @@
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>Get Leaflet gpx plugin working. When done with gpx displayment, work on path elevations.</TD> 
+        <TD> - Get Leaflet gpx plugin working. 
+        <br> - Path elevations. 
+        <br> - Animations</TD> 
     </TR> 
 
     <TR> 
@@ -146,8 +148,8 @@
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>Animation Finalization, testings, documentations</TD> 
-    </TR> 
+        <TD> -Animation Finalization, <br> - testings, <br> - documentations</TD> 
+    </TR>
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
