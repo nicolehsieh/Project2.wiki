@@ -146,7 +146,7 @@
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>Animation Finalization</TD> 
+        <TD>Animation Finalization, testings, documentations</TD> 
     </TR> 
 
     <TR> 
