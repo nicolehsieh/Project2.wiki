@@ -65,12 +65,14 @@
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>E</TD> 
+        <TD>Set up Flask environment on IX and local host. Create upload html template and display gpx data.</TD> 
     </TR> 
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>F
+        <TD>Successfully set up Flask environment on IX and local host. Created upload.html, leaf.html - leaflet display.      
+        <br>Researched on how to use jQuery with treehouse tutorials, and jQuery Documentations.
+        <br>Attempted to display gpx data with jquery-showgpxtracks, GPX plugin for Leaflet, map box. However, it wasn't successful. 
         </TD> 
     </TR> 
 </TABLE>
@@ -105,7 +107,7 @@
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>E</TD> 
+        <TD>Get Leaflet gpx plugin working. When done with gpx displayment, work on path elevations.</TD> 
     </TR> 
 
     <TR> 
@@ -144,7 +146,7 @@
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>E</TD> 
+        <TD>Animation Finalization</TD> 
     </TR> 
 
     <TR> 
