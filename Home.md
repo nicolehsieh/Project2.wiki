@@ -15,6 +15,9 @@
 #### Importing GPX tracks into a SpatiaLite GeoTable 
 - http://www.gpsvisualizer.com/
 
+#### Showing elevation along a path
+- https://developers.google.com/maps/documentation/javascript/examples/elevation-paths
+
 #### Heatmap.js 
 - GMaps: https://www.patrick-wied.at/static/heatmapjs/plugin-gmaps-layer.html
 - Leaflets: https://www.patrick-wied.at/static/heatmapjs/plugin-leaflet-layer.html
