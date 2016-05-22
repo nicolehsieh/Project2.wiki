@@ -114,7 +114,7 @@
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>F
+        <TD>GPX map successfully displayed. <BR> 
         </TD> 
     </TR> 
 </TABLE>
