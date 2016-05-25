@@ -1,3 +1,11 @@
+# Tasks
+* draw an invisible path — 
+* take the points
+* find the start time and end time
+* find the difference between the start time and end time to find how long it took
+* use this to figure out how many points to include in the animation array. maybe put some amount of points (one every half second or so) in the animation array 
+* create another polyline out of this simplified array, make it invisible (opacity=0 or whatever) and animate the marker over this track
+
 ## Possibly Helpful Links:
 
 #### Git
