@@ -85,12 +85,12 @@
     <TR> 
         <TH ROWSPAN=2>Jenny</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>A</TD> 
+        <TD>(Basically anything--this was the week my 415 and ARTD350 projects were due)</TD> 
     </TR> 
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>B
+        <TD> Ended up spending a few hours researching Leaflet.js and trying to figure out basically how it works. Got a very basic map working but didn't connect it with any other code
         </TD> 
     </TR> 
     <TR> 
@@ -127,12 +127,14 @@
     <TR> 
         <TH ROWSPAN=2>Jenny</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>A</TD> 
+        <TD>Finish Animation
+        <br> - Clean up webpage details 
+        <br> - Documentation</TD> 
     </TR> 
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>B
+        <TD>Changed GPX display from Client to Server so that animation was easier--Almost got animation done
         </TD> 
     </TR> 
     <TR> 
@@ -153,6 +155,6 @@
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>F</TD> 
+        <TD>Worked on changing GPX display from client to server, completed animation</TD> 
     </TR> 
 </TABLE>
