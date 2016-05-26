@@ -15,12 +15,12 @@
     <TR> 
         <TH ROWSPAN=2>Julie</TH> 
         <TD><b>Goals</b></TD> 
-        <TD></TD> 
+        <TD>Evaluate usefulness between Leaflet / Google Maps API for animating GPX Tracks and possibly creating Heatmaps or simple geospatial analysis</TD> 
     </TR> 
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>Research & In-class presentation</TD> 
+        <TD>GPX Display Research & In-class presentation</TD> 
     </TR>  
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
