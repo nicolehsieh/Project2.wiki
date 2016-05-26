@@ -20,7 +20,7 @@
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>(1) In-class presentation of general project concept, (2) noted limited knowledge of Flask, Git, and Github Organization, (3) SSIL does not have Garmin Units avalable for individual student rental (at least this week)</TD> 
+        <TD>(1) In-class presentation of general project concept, (2) noted limited knowledge of Flask, Git, and Github Organization, (3) SSIL does not have Garmin units available for individual student rental (at least this week), needs to search in other places for test gpx files</TD> 
     </TR>  
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
@@ -55,12 +55,12 @@
     <TR> 
         <TH ROWSPAN=2>Julie</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>C</TD> 
+        <TD>Evaluate usefulness of the Google Maps API v. Leaflet for displaying GPX data, and look into other interesting map generators/geospatial calculations that can provide interesting, alternate usage of the application</TD> 
     </TR> 
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>D</TD> 
+        <TD>Leaflet seems to be the most applicable/flexible route. Most geospatial calculations (heatmap, etc.) may be too technically advanced for the amount of time we have left.</TD> 
     </TR>  
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
@@ -97,12 +97,12 @@
     <TR> 
         <TH ROWSPAN=2>Julie</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>C
+        <TD> Another group project (and being sick) took up most of the time for the week, no goals set up thus far except for clarifying previously written code from other teammates, and finally figuring out how to push/pull files from the Github repository via command line.
     </TR> 
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>D
+        <TD> Gained a clear understanding of current code, planned on making changes to the standard Bootstrap display for a more inviting UI. 
         </TD> 
     </TR>  
     <TR> 
@@ -143,7 +143,7 @@
     <TR> 
         <TH ROWSPAN=2>Julie</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>Finally figure out git & </TD>
+        <TD>Figure out git, research & create a new custom stylesheet to make a better-looking application. Finish documentation, work on anything that needs to be fixed before final turn-in.</TD>
     </TR> 
 
     <TR> 
