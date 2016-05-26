@@ -137,7 +137,8 @@
     <TR> 
         <TD><b>Accomplished</b></TD> 
         <TD>Changed GPX display from Client to Server so that animation was easier--Almost got animation done
-        </TD> 
+        <br> - made animation move at corresponding speeds to approximate speed of biker at each segment
+        <br> - scaled total duration of animation to length of each ride </TD> 
     </TR> 
     <TR> 
         <TH ROWSPAN=2>Julie</TH> 
