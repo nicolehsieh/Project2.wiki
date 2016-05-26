@@ -114,7 +114,8 @@
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>GPX map successfully displayed. <BR> 
+        <TD> Resolved flask server upload issues and got GPX map to successfully displayed.<br> <br> Experimented the path elevations, however, I don't think we will include elevation in our project anymore because it doesn't seem to be be relevant. (Note to self: discuss with others) We can add if there's enough time. 
+        <BR>
         </TD> 
     </TR> 
 </TABLE>
@@ -155,6 +156,12 @@
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>Worked on changing GPX display from client to server, completed animation</TD> 
+        <TD>Reorganized the GPX display method. Backend server now reads in the file in main flask app.py, then passes information along to Leaftlet.js for displays. <br>
+        <br> Re-setup Flask on IX for Jenny
+        <br>Tested animations with Leaflet.js
+        <br> - Moving Markers - works <br>
+          - Animated Marker - display works, animated marker moves near the line, but animations has problems from times to times. For instance, it may starts at random places, doesn't always move along line (path), sometimes marker moves diagonal to the angle. Problem is addressed in issue #6) <br>    
+          - SNAKEIN - unsuccessful
+        </TD> 
     </TR> 
 </TABLE>
