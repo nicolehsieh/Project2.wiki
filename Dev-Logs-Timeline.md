@@ -72,7 +72,8 @@
         <TD><b>Accomplished</b></TD> 
         <TD>Successfully set up Flask environment on IX and local host. Created upload.html, leaf.html - leaflet display.      
         <br>Researched on how to use jQuery with treehouse tutorials, and jQuery Documentations.
-        <br>Attempted to display gpx data with jquery-showgpxtracks, GPX plugin for Leaflet, map box. However, it wasn't successful. 
+        <br>Attempted to display gpx data with jquery-showgpxtracks, GPX plugin for Leaflet, map box. However, it wasn't successful.
+        <br> Have a very simple file upload page. Files can upload (save) to upload folder. And map displays when data are directly given, but not through upload. 
         </TD> 
     </TR> 
 </TABLE>
