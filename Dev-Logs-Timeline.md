@@ -15,12 +15,12 @@
     <TR> 
         <TH ROWSPAN=2>Julie</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>Evaluate usefulness between Leaflet / Google Maps API for animating GPX Tracks and possibly creating Heatmaps or simple geospatial analysis</TD> 
+        <TD>(1) Help team outline Project Architecture, (2) realize personal, technical limitations for completing the project, (3) rent Garmin Unit from SSIL Lab to create small gpx files for testing</TD> 
     </TR> 
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>GPX Display Research & In-class presentation</TD> 
+        <TD>(1) In-class presentation of general project concept, (2) noted limited knowledge of Flask, Git, and Github Organization, (3) SSIL does not have Garmin Units avalable for individual student rental (at least this week)</TD> 
     </TR>  
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
