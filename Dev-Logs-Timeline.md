@@ -157,11 +157,12 @@
     <TR> 
         <TD><b>Accomplished</b></TD> 
         <TD>Reorganized the GPX display method. Backend server now reads in the file in main flask app.py, then passes information along to Leaftlet.js for displays. <br>
-        <br> Re-setup Flask on IX for Jenny
-        <br>Tested animations with Leaflet.js
+        <br> Re-setup Flask on IX for Jenny <br>
+        <br>Tested a few Leaflet animations
         <br> - Moving Markers - works <br>
           - Animated Marker - display works, animated marker moves near the line, but animations has problems from times to times. For instance, it may starts at random places, doesn't always move along line (path), sometimes marker moves diagonal to the angle. Problem is addressed in issue #6) <br>    
           - SNAKEIN - unsuccessful
+        <br><br> Worked Documentations
         </TD> 
     </TR> 
 </TABLE>
