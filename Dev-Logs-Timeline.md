@@ -143,7 +143,7 @@
     <TR> 
         <TH ROWSPAN=2>Julie</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>C
+        <TD>Finally figure out git & </TD>
     </TR> 
 
     <TR> 
