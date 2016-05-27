@@ -52,7 +52,7 @@ e. Submit button - sends data for secure storage and manipulations
 
 #### 2.5.1.2 Display GPX Track
 
-a. Display uploaded gpx track
+a. Display uploaded GPX track
 
 b. Play Button - start/play animation
 
