@@ -29,46 +29,38 @@ Week 4: Modules integrations
 ## 2.5 Minimum Viable Product: basic system requirements
 
 #### 2.5.1 User-Interface
-a. Navigation Bar
 
-b. Grids 
+a. Navigation Bar <br>
+b. Grids  <br>
+c. Mobile Compatibility <br>
 
-c. Mobile Compatibility
- 
-#### 2.5.2 File Upload Page:
+### 2.5.2 File Upload Page:
+a. File upload form <br>
+b. Accept GPX files<br>
+c. Server safely upload files before storing file directly on the filesystem <br>
+d. Store the uploaded files into the UPLOAD_FOLDER <br>
+e. Submit button - sends data for secure storage and manipulations <br>
 
-a. File upload form
+### 2.5.3 Display GPX Track
+a. Display uploaded GPX track<br>
+b. Play Button - start/play animation<br>
+c. Pause Button - pause animation, when click Play Button track will continue from where it paused <br>
+d. Stop Button - end animation, when click on Play Button track will begin from the start of the path. <br>
+<br>
 
-b. Accept GPX files
+### 2.5.4 Back-end
+a. Flask web microframework <br>
 
-c. Server safely upload files before storing file directly on the filesystem
-
-d. Store the uploaded files into the UPLOAD_FOLDER
-
-e. Submit button - sends data for secure storage and manipulations 
-   
-
-#### 2.5.3 Display GPX Track
-
-a. Display uploaded GPX track
-
-b. Play Button - start/play animation
-
-c. Pause Button - pause animation, when click Play Button track will continue from where it paused
-
-d. Stop Button - end animation, when click on Play Button track will begin from the start of the path.
-
-#### 2.5.4 Back-end
-a. Flask web microframework
-
-##### 2.5.5 Libraries
-a. Bootstrap
-b. Google hosted jQuery
-c. Leaflet.js
-d. Python gpxpy
-e. Python arrow
+### 2.5.5 Libraries
+a. Bootstrap<br>
+b. Google hosted jQuery<br>
+c. Leaflet.js<br>
+d. Python gpxpy<br>
+e. Python arrow<br>
 
 
-##### 2.5.6 Languages 
-a. Python HTML, JavaScript, CSS
-
+### 2.5.6 Languages 
+a. Python<br>
+b. HTML<br>
+c. JavaScript<br>
+d. CSS<br>
