@@ -25,6 +25,9 @@
 <br> - 2.5.6 Languages
 
 #### 3. Software Design
+<br> 3.1 Repository Structure
+<br> 3.2 Software Architecture
+<br> 3.3 Module Interface Specifications
 
 #### 4. Process
 
