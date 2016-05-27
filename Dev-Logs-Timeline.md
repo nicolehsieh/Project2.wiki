@@ -148,7 +148,7 @@
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>Updated stylesheet, debugged navigation bar,  finished Documentation </TD> 
+        <TD>Updated stylesheet, debugged navigation bar, finished Documentation and *attempted* to debug animation duration slider</TD> 
     </TR>  
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
