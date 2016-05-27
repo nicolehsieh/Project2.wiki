@@ -164,7 +164,7 @@
         <br> - Moving Markers - works <br>
           - Animated Marker - display works, animated marker moves near the line, but animations has problems from times to times. For instance, it may starts at random places, doesn't always move along line (path), sometimes marker moves diagonal to the angle. Problem is addressed in issue #6) <br>    
           - SNAKEIN - unsuccessful
-        <br><br> Worked Documentations
+        <br><br> Worked on documentations (wiki's)
         </TD> 
     </TR> 
 </TABLE>
