@@ -28,16 +28,14 @@ Week 4: Modules integrations
 
 ## 2.5 Minimum Viable Product: basic system requirements
 
-### 2.5.1 Front-end
-
-#### 2.5.1.0 User-Interface
+#### 2.5.1 User-Interface
 a. Navigation Bar
 
 b. Grids 
 
 c. Mobile Compatibility
  
-#### 2.5.1.1 File Upload Page:
+#### 2.5.2 File Upload Page:
 
 a. File upload form
 
@@ -50,7 +48,7 @@ d. Store the uploaded files into the UPLOAD_FOLDER
 e. Submit button - sends data for secure storage and manipulations 
    
 
-#### 2.5.1.2 Display GPX Track
+#### 2.5.3 Display GPX Track
 
 a. Display uploaded GPX track
 
@@ -59,3 +57,24 @@ b. Play Button - start/play animation
 c. Pause Button - pause animation, when click Play Button track will continue from where it paused
 
 d. Stop Button - end animation, when click on Play Button track will begin from the start of the path.
+
+#### 2.5.4 Back-end
+
+a. Flask web microframework
+
+##### 2.5.5 Languages 
+a. Python HTML, JavaScript, CSS
+
+##### 2.5.6 Libraries
+a. Bootstrap
+b. Google hosted jQuery
+c. Leaflet.js
+d. Python gpxpy
+e. Python arrow
+
+
+
+
+
+#### 2.5.2.1 Languages 
+PHP & SQL
