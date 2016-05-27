@@ -2,16 +2,16 @@
 
 ## Table of Contents & Page Summaries:
 
-1.
+1. Introduction
 
-2.
+2. Scope of Project
 
-3.
+3. Software Design
 
-4.
+4. Process
 
-5.
+5. Build and Deployment
 
-6.
+6. User's Guide
 
-7.
+7. Operational Scenarios
