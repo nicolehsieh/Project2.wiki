@@ -138,7 +138,9 @@
         <TD><b>Accomplished</b></TD> 
         <TD>Changed GPX display from Client to Server so that animation was easier--Almost got animation done
         <br> - made animation move at corresponding speeds to approximate speed of biker at each segment
-        <br> - scaled total duration of animation to length of each ride </TD> 
+        <br> - scaled total duration of animation to length of each ride 
+        <br> - added Play, Pause, and Stop buttons 
+        <br> - tried to add user-defined animation duration slider - incomplete (displayed slider value but did not connect to actual value. Set up the rest of the code so that if the one variable could be successfully sent, everything else would automatically work </TD> 
     </TR> 
     <TR> 
         <TH ROWSPAN=2>Julie</TH> 
