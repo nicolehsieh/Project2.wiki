@@ -2,16 +2,20 @@
 
 ## Table of Contents & Page Summaries:
 
-1. Introduction
+#### 1. Introduction
 
-2. Scope of Project
+1.1 Purpose of Document
+1.2 Contributors
+1.3 Glossary of Terms
 
-3. Software Design
+#### 2. Scope of Project
 
-4. Process
+#### 3. Software Design
 
-5. Build and Deployment
+#### 4. Process
 
-6. User's Guide
+#### 5. Build and Deployment
 
-7. Operational Scenarios
+#### 6. User's Guide
+
+#### 7. Operational Scenarios
