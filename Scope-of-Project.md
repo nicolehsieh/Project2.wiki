@@ -24,3 +24,38 @@ Week 2: Front-end upload page, displaying data on map
 Week 3: Data extraction and animations
 
 Week 4: Modules integrations
+
+
+## 2.5 Minimum Viable Product: basic system requirements
+
+### 2.5.1 Front-end
+
+#### 2.5.1.0 User-Interface
+a. Navigation Bar
+
+b. Grids 
+
+c. Mobile Compatibility
+ 
+#### 2.5.1.1 File Upload Page:
+
+a. File upload form
+
+b. Accept GPX files
+
+c. Server safely upload files before storing file directly on the filesystem
+
+d. Store the uploaded files into the UPLOAD_FOLDER
+
+e. Submit button - sends data for secure storage and manipulations 
+   
+
+#### 2.5.1.2 Display GPX Track
+
+a. Display uploaded gpx track
+
+b. Play Button - start/play animation
+
+c. Pause Button - pause animation, when click Play Button track will continue from where it paused
+
+d. Stop Button - end animation, when click on Play Button track will begin from the start of the path.
