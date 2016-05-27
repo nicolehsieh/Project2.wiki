@@ -8,4 +8,4 @@ Regular meetings (both in-person, and remote meetings) were schedules in class a
 
 ## 4.2 Workflow and Timeline
 <b>I'm going to put a graph in here, if I have time</b>
-* Project management. Provide any other evidence useful in seeing that your project was well-managed. This could be meeting notes, a narrative account of your progress, a Gantt chart showing planned and actual progress, or something else appropriate for your project. I'll expect to find this in your wiki unless your README file tells me to look somewhere else.
+
