@@ -9,7 +9,6 @@
 <br> 1.3 Glossary of Terms
 
 #### 2. Scope of Project
-
 <br><b> 2.1 Version </b>
 <br><b> 2.2 Vision </b>
 <br><b> 2.3 Overview </b>
@@ -30,7 +29,7 @@
 <br> 3.3 Module Interface Specifications
 
 #### 4. Process
-
+<br> 4.1 Project Management
 #### 5. Build and Deployment
 
 #### 6. User's Guide
