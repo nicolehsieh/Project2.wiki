@@ -59,13 +59,9 @@ c. Pause Button - pause animation, when click Play Button track will continue fr
 d. Stop Button - end animation, when click on Play Button track will begin from the start of the path.
 
 #### 2.5.4 Back-end
-
 a. Flask web microframework
 
-##### 2.5.5 Languages 
-a. Python HTML, JavaScript, CSS
-
-##### 2.5.6 Libraries
+##### 2.5.5 Libraries
 a. Bootstrap
 b. Google hosted jQuery
 c. Leaflet.js
@@ -73,8 +69,6 @@ d. Python gpxpy
 e. Python arrow
 
 
+##### 2.5.6 Languages 
+a. Python HTML, JavaScript, CSS
 
-
-
-#### 2.5.2.1 Languages 
-PHP & SQL
