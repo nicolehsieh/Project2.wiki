@@ -143,12 +143,12 @@
     <TR> 
         <TH ROWSPAN=2>Julie</TH> 
         <TD><b>Goals</b></TD> 
-        <TD>Figure out git, research & create a new custom stylesheet to make a better-looking application. Finish documentation, work on anything that needs to be fixed before final turn-in.</TD>
+        <TD>Figure out git, research & create a new custom stylesheet to make a better-looking application. Finish documentation, work on anything that needs to be fixed -namely, the animation duration slider- before final turn-in.</TD>
     </TR> 
 
     <TR> 
         <TD><b>Accomplished</b></TD> 
-        <TD>D</TD> 
+        <TD>Updated stylesheet, debugged navigation bar,  finished Documentation </TD> 
     </TR>  
     <TR> 
         <TH ROWSPAN=2>Nicole Hsieh</TH> 
