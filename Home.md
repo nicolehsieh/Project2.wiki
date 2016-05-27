@@ -32,9 +32,10 @@
 <br> 4.1 Project Management
 #### 5. Build and Deployment
 
-#### 6. User's Guide
-
-#### 7. Operational Scenarios
+#### 6. Operational Scenarios
+<br> 6.1 Typical Scenarios
+<br> 6.2 Extreme and Stress Scenarios
+#### 7. User's Guide
 <br> 7.1 Installation
 <br> 7.2 Usage Overview
 <br> 7.3 Feature Index
