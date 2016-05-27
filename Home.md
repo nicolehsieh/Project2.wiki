@@ -14,7 +14,7 @@
 
 #### GPSVISUALIZER:
 * http://www.gpsvisualizer.com/
-* We can go there to check the gpx dataset
+* We can go there to verify our path
 
 #### Google Map API:
 - Visualization: Map: https://developers.google.com/chart/interactive/docs/gallery/map#fullhtml
