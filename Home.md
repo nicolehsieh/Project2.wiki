@@ -1,6 +1,6 @@
 #This Wiki will provide information helpful to GPX Visualizer users and developers. 
 
-## Table of Contents & Page Summaries:
+## Table of Contents:
 
 #### 1. Introduction
 
