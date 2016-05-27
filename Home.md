@@ -4,9 +4,9 @@
 
 #### 1. Introduction
 
-1.1 Purpose of Document
-1.2 Contributors
-1.3 Glossary of Terms
+<br> 1.1 Purpose of Document
+<br> 1.2 Contributors
+<br> 1.3 Glossary of Terms
 
 #### 2. Scope of Project
 
