@@ -31,7 +31,10 @@
 #### 4. Process
 <br> 4.1 Project Management
 #### 5. Build and Deployment
-
+<br> <b> Installation </b>
+<br> Set Up Environment locally
+<br>  - Mac OS / Linux 
+<br> Set Up on Ix
 #### 6. Operational Scenarios
 <br> 6.1 Typical Scenarios
 <br> 6.2 Extreme and Stress Scenarios
