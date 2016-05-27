@@ -1,4 +1,4 @@
-#This Wiki will provide information helpful to GPX visualizer users and developers. 
+#This Wiki will provide information helpful to GPX Visualizer users and developers. 
 
 ## Table of Contents & Page Summaries:
 
